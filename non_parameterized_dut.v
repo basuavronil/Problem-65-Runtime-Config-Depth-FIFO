@@ -3,7 +3,7 @@
 // Runtime Reconfigurable-Depth FIFO without parameters (Hardcoded Max Depth 64, 8-bit Data)
 // ============================================================================
 `timescale 1ns/1ps   
-
+   
 module reconfig_fifo_fixed (
     input  wire       clk,
     input  wire       rst_n,
