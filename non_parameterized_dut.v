@@ -6,7 +6,7 @@
       
 module reconfig_fifo_fixed (    
     input  wire       clk,  
-    input  wire       rst_n,  
+    input  wire       rst_n,    
     input  wire [1:0] depth_sel,       // requested depth (8, 16, 32, 64)
     input  wire       wr_en,
     input  wire       rd_en,
