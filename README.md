@@ -3,7 +3,7 @@
 ## 1. Architectural Overview
 
 The `reconfig_fifo` is a high-efficiency, runtime-scalable synchronous FIFO designed to minimize **dynamic power consumption** in FPGA and ASIC designs. 
-
+  
 Traditional FIFOs sized for peak traffic conditions (N = 64) incur fixed dynamic switching power penalties regardless of instantaneous throughput demands. In shallow operating modes (e.g., streaming burst packets requiring only 8 or 16 entries), driving high-order address bits and wide comparison logic wastes clock-tree power and induces redundant flip-flop toggling.
 
 This architecture mitigates dynamic power overhead through **fine-grained bit-level clock-enable (CE) pointer gating** and **dynamic address bound masking**, maintaining a fixed physical memory layout while scaling switching activity strictly to match active workload requirements.
