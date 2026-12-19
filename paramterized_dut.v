@@ -10,7 +10,7 @@
 //              2'b11 -> depth 64  (active_bits = 6) 
 //   
 // Reconfiguration is only latched when the FIFO is empty (interlock),
-// otherwise wr_ptr/rd_ptr comparisons would be meaningless mid-flight.
+// otherwise wr_ptr/rd_ptr comparisons would be meaningless mid-flight.   
 // ============================================================================     
 `timescale 1ns/1ps  
    
