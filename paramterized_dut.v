@@ -12,7 +12,7 @@
 // Reconfiguration is only latched when the FIFO is empty (interlock),
 // otherwise wr_ptr/rd_ptr comparisons would be meaningless mid-flight.
 // ============================================================================
-`timescale 1ns/1ps
+`timescale 1ns/1ps  
    
 module reconfig_fifo #(
     parameter DATA_WIDTH = 8,
