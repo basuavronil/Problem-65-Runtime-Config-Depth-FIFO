@@ -2,7 +2,7 @@
 
 > "In modern SoC and FPGA designs, standard FIFOs are statically sized for peak throughput—for example, 64 entries. However, during burst-shallow or low-traffic phases, a 64-entry FIFO still incurs the full dynamic switching power overhead of its high-order pointer bits, clock trees, and comparison logic, even when only using 8 or 16 entries. To solve this, I designed and verified a Runtime-Reconfigurable Synchronous FIFO that dynamically scales its active depth across 8, 16, 32, and 64 entry windows without requiring re-synthesis. By utilizing fine-grained bit-level clock gating on pointer registers and an empty-state interlock, we achieve monotonic dynamic power scaling while maintaining a fixed physical memory footprint."   
           
-## 2. Defining the Operational "Windows" (Depth Modes)
+## 2. Defining the Operational "Windows" (Depth Modes)   
    
 In this architecture, the FIFO's operational scope is broken down into four distinct **active windows** selected dynamically via a `depth_sel[1:0]` control bus:
 
