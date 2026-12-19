@@ -8,7 +8,7 @@
 //              2'b01 -> depth 16  (active_bits = 4)
 //              2'b10 -> depth 32  (active_bits = 5)  
 //              2'b11 -> depth 64  (active_bits = 6) 
-//
+//   
 // Reconfiguration is only latched when the FIFO is empty (interlock),
 // otherwise wr_ptr/rd_ptr comparisons would be meaningless mid-flight.
 // ============================================================================     
