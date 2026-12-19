@@ -12,7 +12,7 @@ In this architecture, the FIFO's operational scope is broken down into four dist
 * **Window 4 (Depth 64):** `depth_sel = 2'b11` | Active pointer bits = `6` (`active_bits = 6`) | Address range: `0x00` to `0x3F`.
   
 ---
-
+    
 ## 3. How Masking and Pointer Logic Function Across Windows (Intuitive Breakdown)
 
 Think of your FIFO pointer like a digital odometer or a counter with 6 digits (Bits 0 through 5). Normally, it counts all the way from 0 up to 63. Here is how the two key mechanisms work to control it:
