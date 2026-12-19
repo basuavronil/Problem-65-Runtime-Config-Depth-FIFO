@@ -4,7 +4,7 @@
 // of unused pointer MSBs.  
 //  
 // MAX_DEPTH  = 64  (ADDR_WIDTH = 6)
-// depth_sel  = 2'b00 -> depth 8   (active_bits = 3)     
+// depth_sel  = 2'b00 -> depth 8   (active_bits = 3)        
 //              2'b01 -> depth 16  (active_bits = 4)  
 //              2'b10 -> depth 32  (active_bits = 5)  
 //              2'b11 -> depth 64  (active_bits = 6) 
