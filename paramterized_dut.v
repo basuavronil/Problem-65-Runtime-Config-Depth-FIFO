@@ -1,7 +1,7 @@
 // ============================================================================
 // reconfig_fifo.v
 // Runtime Reconfigurable-Depth FIFO with explicit bit-level clock-gating
-// of unused pointer MSBs.
+// of unused pointer MSBs.  
 //
 // MAX_DEPTH  = 64  (ADDR_WIDTH = 6)
 // depth_sel  = 2'b00 -> depth 8   (active_bits = 3)
