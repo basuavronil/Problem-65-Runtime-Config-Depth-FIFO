@@ -8,7 +8,7 @@ In this architecture, the FIFO's operational scope is broken down into four dist
 
 * **Window 1 (Depth 8):** `depth_sel = 2'b00` | Active pointer bits = `3` (`active_bits = 3`) | Address range: `0x00` to `0x07`.
 * **Window 2 (Depth 16):** `depth_sel = 2'b01` | Active pointer bits = `4` (`active_bits = 4`) | Address range: `0x00` to `0x0F`.
-* **Window 3 (Depth 32):** `depth_sel = 2'b10` | Active pointer bits = `5` (`active_bits = 5`) | Address range: `0x00` to `0x1F`.
+* **Window 3 (Depth 32):** `depth_sel = 2'b10` | Active pointer bits = `5` (`active_bits = 5`) | Address range: `0x00` to `0x1F`.   
 * **Window 4 (Depth 64):** `depth_sel = 2'b11` | Active pointer bits = `6` (`active_bits = 6`) | Address range: `0x00` to `0x3F`.
 
 ---
