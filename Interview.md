@@ -10,7 +10,7 @@ In this architecture, the FIFO's operational scope is broken down into four dist
 * **Window 2 (Depth 16):** `depth_sel = 2'b01` | Active pointer bits = `4` (`active_bits = 4`) | Address range: `0x00` to `0x0F`.  
 * **Window 3 (Depth 32):** `depth_sel = 2'b10` | Active pointer bits = `5` (`active_bits = 5`) | Address range: `0x00` to `0x1F`.   
 * **Window 4 (Depth 64):** `depth_sel = 2'b11` | Active pointer bits = `6` (`active_bits = 6`) | Address range: `0x00` to `0x3F`.
-  
+    
 ---
       
 ## 3. How Masking and Pointer Logic Function Across Windows (Intuitive Breakdown)
