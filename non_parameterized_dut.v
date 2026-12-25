@@ -17,7 +17,6 @@ module reconfig_fifo_fixed (
     output wire [2:0] active_bits_o,   // for verification/debug
     output wire [5:0] ptr_gate_mask_o  // 6-bit gate mask
 );
-
     // Hardcoded physical memory array (64 entries of 8 bits)
     reg [7:0] mem [0:63];
 
